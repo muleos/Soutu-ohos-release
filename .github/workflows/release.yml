@@ -12,10 +12,10 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --retry 3 "https://aka.doubaocdn.com/s/MTVRafUmZz" -o Soutu-2.0.3-unsigned.hap
-          ls -l Soutu-2.0.3-unsigned.hap
+          curl -fL --retry 3 "https://aka.doubaocdn.com/s/T9KVd759OR" -o Soutu-2.0.4-unsigned.hap
+          ls -l Soutu-2.0.4-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.0.3 Soutu-2.0.3-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.0.3" -n "搜图神器Lite v2.0.3 侧载包：详情页互动底栏透明玻璃优化，无文字圆形玻璃图标按钮，保存按钮去蓝色高亮"
+          gh release create v2.0.4 Soutu-2.0.4-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.0.4" -n "搜图神器Lite v2.0.4 侧载包：首页与专题详情页顶部胶囊支持上滑收起、下滑展开动画"
