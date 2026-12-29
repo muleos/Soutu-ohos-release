@@ -12,10 +12,10 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --retry 3 "https://aka.doubaocdn.com/s/5QK960rcmW" -o Soutu-2.0.8-unsigned.hap
-          ls -l Soutu-2.0.8-unsigned.hap
+          curl -fL --retry 3 "https://aka.doubaocdn.com/s/VkzqtybZQQ" -o Soutu-2.0.9-unsigned.hap
+          ls -l Soutu-2.0.9-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.0.8 Soutu-2.0.8-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.0.8" -n "搜图神器Lite v2.0.8 侧载包：进入详情只加载当前点击查看的那张原图，不再预下载相邻/列表其它原图，滑到哪张才加载哪张"
+          gh release create v2.0.9 Soutu-2.0.9-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.0.9" -n "搜图神器Lite v2.0.9 侧载包：详情页只预加载左右相邻各 1 张原图，其余页不下载，兼顾滑动流畅与流量"
