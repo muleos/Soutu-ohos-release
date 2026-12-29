@@ -12,10 +12,10 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --retry 3 "https://aka.doubaocdn.com/s/gCmfvGUSHj" -o Soutu-2.1.1-unsigned.hap
-          ls -l Soutu-2.1.1-unsigned.hap
+          curl -fL --retry 3 "https://aka.doubaocdn.com/s/09cjTAECXK" -o Soutu-2.1.2-unsigned.hap
+          ls -l Soutu-2.1.2-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.1.1 Soutu-2.1.1-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.1.1" -n "搜图神器Lite v2.1.1 侧载包：修复进入我的下载闪退（持久化记录还原为 DownloadRecord 实例）"
+          gh release create v2.1.2 Soutu-2.1.2-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.1.2" -n "搜图神器Lite v2.1.2 侧载包：专题页封面加载失败自动带 Referer 重试，仍失败则显示该专题第一张图，不再留白"
