@@ -12,10 +12,10 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/7DHWTntMzH" -o Soutu-2.2.6-unsigned.hap
-          ls -l Soutu-2.2.6-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/Kl3cifFbPu" -o Soutu-2.2.7-unsigned.hap
+          ls -l Soutu-2.2.7-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.2.6 Soutu-2.2.6-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.2.6" -n "搜图神器Lite v2.2.6 侧载包：动态壁纸页顶栏与底栏沉浸光感；排行榜榜单标题行随滚动隐藏/显示，图集分区胶囊行与排行榜一致；广场页去掉右上角刷新按钮；工具箱去掉 AI 工具与 AI 绘画入口；站点导航顶部新增最热网站导航卡片"
+          gh release create v2.2.7 Soutu-2.2.7-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.2.7" -n "搜图神器Lite v2.2.7 侧载包：「我的」个人资料卡背景持久缓存到 filesDir，后续启动与进入页面直接复用不再重复加载；专题页顶部「专题 / 排行榜 / 图集」主胶囊随页面滚动隐藏/显示，与排行榜周榜/新作榜胶囊行为一致；排行榜与图集页主胶囊和分区胶囊同步显隐，图集下方热门图集/最新图集/会员专区改为与顶部图集胶囊同款磨砂背景并靠左排列"
