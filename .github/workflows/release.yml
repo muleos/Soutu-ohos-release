@@ -12,10 +12,10 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/dkcokcLZMQ" -o Soutu-2.1.5-unsigned.hap
-          ls -l Soutu-2.1.5-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/cd5BSO8dVC" -o Soutu-2.2.0-unsigned.hap
+          ls -l Soutu-2.2.0-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.1.5 Soutu-2.1.5-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.1.5" -n "搜图神器Lite v2.1.5 侧载包：专题页新增最美横图、精选头像、精选图集、斗图表情包、超清壁纸、AI绘画、美女专题，并恢复动态壁纸、海外壁纸，全部专题完整展示"
+          gh release create v2.2.0 Soutu-2.2.0-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.2.0" -n "搜图神器Lite v2.2.0 侧载包：新增广场动态流、排行榜与图集（含会员专区）、色系壁纸专题、AI工具与AI绘画入口、官方风格我的资料卡与我的日签、7大分类站点导航；专题、排行榜、图集三 Tab 与底部四 Tab 布局"
