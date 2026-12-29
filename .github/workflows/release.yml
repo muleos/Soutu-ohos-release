@@ -12,10 +12,10 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/pobycx4UXU" -o Soutu-2.2.1-unsigned.hap
-          ls -l Soutu-2.2.1-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/1qlVpMYnTV" -o Soutu-2.2.2-unsigned.hap
+          ls -l Soutu-2.2.2-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.2.1 Soutu-2.2.1-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.2.1" -n "搜图神器Lite v2.2.1 侧载包：修复专题页、广场页顶栏与底栏沉浸光感（内容全屏穿透半透明顶栏和悬浮底栏）；专题页「专题 / 排行榜 / 图集」改为独立胶囊按钮"
+          gh release create v2.2.2 Soutu-2.2.2-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.2.2" -n "搜图神器Lite v2.2.2 侧载包：广场页改为双列瀑布流并修复动态显示不全；我的资料卡背景每日随机切换壁纸并移除重复会员中心按钮；美化我的页功能小图标；修复 VIP 会员图集无法查看"
