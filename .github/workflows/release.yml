@@ -12,10 +12,10 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/UEmIZaC6no" -o Soutu-2.2.9-unsigned.hap
-          ls -l Soutu-2.2.9-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/aa40JJPd7G" -o Soutu-2.3.0-unsigned.hap
+          ls -l Soutu-2.3.0-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.2.9 Soutu-2.2.9-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.2.9" -n "搜图神器Lite v2.2.9 侧载包：竖屏壁纸瀑布流支持 3 列显示与自适应更多列（2~5 列），设置新增竖屏壁纸列数选项，图片浏览页支持双指缩放切换 2/3 列；工具箱去掉我的日签与站点导航，参照官方 App 新增拼图（横向/纵向拼接、宫格拼图）、图片文字化、纯色图制作；图片详情页顶部序号与底部描述文字按背景亮度自适应切换深色/白色"
+          gh release create v2.3.0 Soutu-2.3.0-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.3.0" -n "搜图神器Lite v2.3.0 侧载包：新增热门搜索专题（默认排在电脑壁纸后）、P站专题与摄影专题；全专题标签从官方配置补全，专题页支持展开全部标签并长按拖动排序；顶栏标题按背景亮度反色；底栏长按设默认启动页改为高强度振动；设置移除竖屏列数开关；AI 工具页对齐官方为搜索框+双列横幅卡片并补齐全部工具；我的页新增微应用分类入口；站点导航热门站点替换为官方热门清单"
