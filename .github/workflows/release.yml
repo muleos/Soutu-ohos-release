@@ -12,10 +12,10 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --retry 3 "https://aka.doubaocdn.com/s/wiqml5CbgA" -o Soutu-2.1.4-unsigned.hap
-          ls -l Soutu-2.1.4-unsigned.hap
+          curl -fL --retry 3 "https://aka.doubaocdn.com/s/dkcokcLZMQ" -o Soutu-2.1.5-unsigned.hap
+          ls -l Soutu-2.1.5-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.1.4 Soutu-2.1.4-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.1.4" -n "搜图神器Lite v2.1.4 侧载包：站点导航网页浏览页顶栏改为首页同款沉浸光感透明玻璃顶栏，网页内容从顶栏下方穿透并轻微模糊透出"
+          gh release create v2.1.5 Soutu-2.1.5-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.1.5" -n "搜图神器Lite v2.1.5 侧载包：专题页新增最美横图、精选头像、精选图集、斗图表情包、超清壁纸、AI绘画、美女专题，并恢复动态壁纸、海外壁纸，全部专题完整展示"
