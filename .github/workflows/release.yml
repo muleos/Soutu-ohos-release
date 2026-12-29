@@ -12,10 +12,10 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/S6by7spEsw" -o Soutu-2.2.4-unsigned.hap
-          ls -l Soutu-2.2.4-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/nyFyYrR52e" -o Soutu-2.2.5-unsigned.hap
+          ls -l Soutu-2.2.5-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.2.4 Soutu-2.2.4-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.2.4" -n "搜图神器Lite v2.2.4 侧载包：动态壁纸专题改为官方动态壁纸视频列表与全屏循环播放页；专题卡片支持长按拖动排序；AI 工具、工具箱、站点导航图标升级为彩色渐变圆角风格；广场动态支持进入动态详情并播放视频、话题标签可点击进入话题页"
+          gh release create v2.2.5 Soutu-2.2.5-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.2.5" -n "搜图神器Lite v2.2.5 侧载包：首页/专题/广场内容冷启动先显示本地缓存再刷新，广场新增下拉刷新，底部 Tab 长按可设为默认启动页；首页动态壁纸展示视频壁纸并修复专题动态壁纸封面；话题动态流页面顶栏底栏沉浸；我的资料卡改为随机横屏壁纸并去掉会员生效行；我的日签支持随机图片背景"
