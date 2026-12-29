@@ -12,7 +12,7 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --retry 3 "https://aka.doubaocdn.com/s/dkcokcLZMQ" -o Soutu-2.1.5-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/dkcokcLZMQ" -o Soutu-2.1.5-unsigned.hap
           ls -l Soutu-2.1.5-unsigned.hap
       - name: Publish release
         env:
