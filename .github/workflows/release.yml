@@ -12,10 +12,10 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/46VffE18On" -o Soutu-2.2.8-unsigned.hap
-          ls -l Soutu-2.2.8-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/UEmIZaC6no" -o Soutu-2.2.9-unsigned.hap
+          ls -l Soutu-2.2.9-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.2.8 Soutu-2.2.8-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.2.8" -n "搜图神器Lite v2.2.8 侧载包：「我的」资料卡背景每个自然日刷新一次并持久缓存，卡片右上角新增小的手动刷新按钮，文字/图标继续随背景明暗自适应；「我的日签」每个自然日生成一张并持久化当日背景/配色/文案/署名，同一天进入不刷新，仅跨天或手动切换时更新；广场信息流缩略图修复 HEIC 格式与花瓣防盗链导致部分图片不显示、查看大图才显示的问题；专题页顶部「专题 / 排行榜 / 图集」主胶囊及排行榜/图集分区胶囊随页面滚动显隐，图集下方热门图集/最新图集/会员专区改为与顶部图集胶囊同款磨砂背景并靠左排列"
+          gh release create v2.2.9 Soutu-2.2.9-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.2.9" -n "搜图神器Lite v2.2.9 侧载包：竖屏壁纸瀑布流支持 3 列显示与自适应更多列（2~5 列），设置新增竖屏壁纸列数选项，图片浏览页支持双指缩放切换 2/3 列；工具箱去掉我的日签与站点导航，参照官方 App 新增拼图（横向/纵向拼接、宫格拼图）、图片文字化、纯色图制作；图片详情页顶部序号与底部描述文字按背景亮度自适应切换深色/白色"
