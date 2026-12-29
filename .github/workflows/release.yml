@@ -12,10 +12,10 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/Kl3cifFbPu" -o Soutu-2.2.7-unsigned.hap
-          ls -l Soutu-2.2.7-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/46VffE18On" -o Soutu-2.2.8-unsigned.hap
+          ls -l Soutu-2.2.8-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.2.7 Soutu-2.2.7-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.2.7" -n "搜图神器Lite v2.2.7 侧载包：「我的」个人资料卡背景持久缓存到 filesDir，后续启动与进入页面直接复用不再重复加载；专题页顶部「专题 / 排行榜 / 图集」主胶囊随页面滚动隐藏/显示，与排行榜周榜/新作榜胶囊行为一致；排行榜与图集页主胶囊和分区胶囊同步显隐，图集下方热门图集/最新图集/会员专区改为与顶部图集胶囊同款磨砂背景并靠左排列"
+          gh release create v2.2.8 Soutu-2.2.8-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.2.8" -n "搜图神器Lite v2.2.8 侧载包：「我的」资料卡背景每个自然日刷新一次并持久缓存，卡片右上角新增小的手动刷新按钮，文字/图标继续随背景明暗自适应；「我的日签」每个自然日生成一张并持久化当日背景/配色/文案/署名，同一天进入不刷新，仅跨天或手动切换时更新；广场信息流缩略图修复 HEIC 格式与花瓣防盗链导致部分图片不显示、查看大图才显示的问题；专题页顶部「专题 / 排行榜 / 图集」主胶囊及排行榜/图集分区胶囊随页面滚动显隐，图集下方热门图集/最新图集/会员专区改为与顶部图集胶囊同款磨砂背景并靠左排列"
