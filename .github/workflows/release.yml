@@ -12,10 +12,10 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --retry 3 "https://aka.doubaocdn.com/s/86YcPcgHOa" -o Soutu-2.0.6-unsigned.hap
-          ls -l Soutu-2.0.6-unsigned.hap
+          curl -fL --retry 3 "https://aka.doubaocdn.com/s/bNU97sqGjr" -o Soutu-2.0.7-unsigned.hap
+          ls -l Soutu-2.0.7-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.0.6 Soutu-2.0.6-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.0.6" -n "搜图神器Lite v2.0.6 侧载包：站点导航网址浏览页顶栏改为官方沉浸光感玻璃顶栏"
+          gh release create v2.0.7 Soutu-2.0.7-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.0.7" -n "搜图神器Lite v2.0.7 侧载包：首页仅加载缩略图；详情页先模糊缩略图占位+进度环再淡入原图；防盗链图床自动带 Referer 下载修复 403；彻底失败的图自动隐藏"
