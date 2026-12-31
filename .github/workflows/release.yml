@@ -12,11 +12,11 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/QGwPRnLbya" -o Soutu-2.5.22-unsigned.hap
-          ls -l Soutu-2.5.22-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/9ZAGJaw35P" -o Soutu-2.5.23-unsigned.hap
+          ls -l Soutu-2.5.23-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.5.22 Soutu-2.5.22-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.22" -n "搜图神器Lite v2.5.22 侧载包：搜索结果页对齐官方分类展示，新增全部（精选图集/热门推荐/热门动态/全网综合分区）、热门推荐、热门动态、全网综合主标签与下拉细分类频道。打包版本：2.5.22 / versionCode 2005022。"
-# trigger 2.5.22
+          gh release create v2.5.23 Soutu-2.5.23-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.23" -n "搜图神器Lite v2.5.23 侧载包：搜索结果页「热门动态」分类同步广场页，改为双列瀑布流 MomentCard 展示；「全部」聚合页热门动态预览同步改为双列卡片布局。打包版本：2.5.23 / versionCode 2005023。"
+# trigger 2.5.23
