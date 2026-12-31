@@ -19,4 +19,4 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh release create v2.5.17 Soutu-2.5.17-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.17" -n "搜图神器Lite v2.5.17 侧载包：我的下载、浏览历史、我的收藏页顶栏新增「多选」入口，点击直接进入多选模式，支持单条勾选/全选/批量删除（收藏页批量移出收藏、加入图集）；同时保留长按单条进入多选或单条删除。"
-# trigger 2.5.17
+# trigger 2.5.17 retry
