@@ -12,11 +12,11 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/ESEOkDuUX0" -o Soutu-2.5.16-unsigned.hap
-          ls -l Soutu-2.5.16-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/V3UmzpprJ7" -o Soutu-2.5.17-unsigned.hap
+          ls -l Soutu-2.5.17-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.5.16 Soutu-2.5.16-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.16" -n "搜图神器Lite v2.5.16 侧载包：底部 Tab 新增「排行榜」独立页，原专题页排行榜分区移出，专题页仅保留「专题」「图集」两个分区；搜索页结果页点击返回或系统返回先回到搜索落地页（保留搜索历史/热门搜索），落地页再返回才退出搜索页。"
-# trigger 2.5.16
+          gh release create v2.5.17 Soutu-2.5.17-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.17" -n "搜图神器Lite v2.5.17 侧载包：我的下载、浏览历史、我的收藏页顶栏新增「多选」入口，点击直接进入多选模式，支持单条勾选/全选/批量删除（收藏页批量移出收藏、加入图集）；同时保留长按单条进入多选或单条删除。"
+# trigger 2.5.17
