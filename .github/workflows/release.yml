@@ -12,11 +12,11 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/13pBYwnA8T" -o Soutu-2.5.13-unsigned.hap
-          ls -l Soutu-2.5.13-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/NoPpa20lB1" -o Soutu-2.5.14-unsigned.hap
+          ls -l Soutu-2.5.14-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.5.13 Soutu-2.5.13-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.13" -n "搜图神器Lite v2.5.13 侧载包：搜索页顶部搜索框改为与胶囊按钮一致的透明模糊玻璃（透明底 + 仅控件区域背景模糊 + 高光描边，参考首页顶栏透明模糊），搜索落地页与结果页共用同一顶栏玻璃并去掉白色横条；包含 2.5.12 HDS 搜索框布局与 2.5.11 结果页玻璃顶栏/排序胶囊。"
-# retry 2.5.13
+          gh release create v2.5.14 Soutu-2.5.14-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.14" -n "搜图神器Lite v2.5.14 侧载包：搜索页顶栏背景改为偏透明的轻模糊（去掉白色蒙层与提亮，仅保留透明背景模糊），更接近首页顶栏透明模糊观感；搜索框与返回圆钮的透明模糊胶囊材质保持不变。"
+# trigger 2.5.14
