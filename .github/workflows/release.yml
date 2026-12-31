@@ -12,11 +12,11 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/jzFa8oCQnU" -o Soutu-2.5.19-unsigned.hap
-          ls -l Soutu-2.5.19-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/ulhdw0AD1G" -o Soutu-2.5.20-unsigned.hap
+          ls -l Soutu-2.5.20-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.5.19 Soutu-2.5.19-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.19" -n "搜图神器Lite v2.5.19 侧载包：修复我的下载、浏览历史、我的收藏多选后状态更新异常；多选角标参考华为浏览器改为圆圈内显示已选顺序数字；多选底部悬浮栏参考 VHome 升级为沉浸光感磨砂玻璃样式。"
-# trigger 2.5.19
+          gh release create v2.5.20 Soutu-2.5.20-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.20" -n "搜图神器Lite v2.5.20 侧载包：去掉图片多选选中后的整块蓝色选中蒙层，仅保留右上角已选序号圆圈；多选底部悬浮栏升级为与图片详情页悬浮互动栏同款沉浸光感磨砂样式。"
+# trigger 2.5.20
