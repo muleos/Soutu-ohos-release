@@ -12,11 +12,11 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/NoPpa20lB1" -o Soutu-2.5.14-unsigned.hap
-          ls -l Soutu-2.5.14-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/phezRJc610" -o Soutu-2.5.15-unsigned.hap
+          ls -l Soutu-2.5.15-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.5.14 Soutu-2.5.14-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.14" -n "搜图神器Lite v2.5.14 侧载包：搜索页顶栏背景改为偏透明的轻模糊（去掉白色蒙层与提亮，仅保留透明背景模糊），更接近首页顶栏透明模糊观感；搜索框与返回圆钮的透明模糊胶囊材质保持不变。"
-# trigger 2.5.14
+          gh release create v2.5.15 Soutu-2.5.15-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.15" -n "搜图神器Lite v2.5.15 侧载包：首页热门搜索专题内容移至搜索页（搜索历史/热门搜索词卡片下方，按热门搜索专题同款双列卡片排版展示并支持上拉加载更多），首页移除热门搜索专题；专题页与搜索页热门搜索卡片点击同步官方逻辑，按 hotSearchWord || name 跳转对应关键词搜索结果页。"
+# trigger 2.5.15
