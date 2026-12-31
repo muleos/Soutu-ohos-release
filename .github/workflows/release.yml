@@ -19,3 +19,4 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh release create v2.5.13 Soutu-2.5.13-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.13" -n "搜图神器Lite v2.5.13 侧载包：搜索页顶部搜索框改为与胶囊按钮一致的透明模糊玻璃（透明底 + 仅控件区域背景模糊 + 高光描边，参考首页顶栏透明模糊），搜索落地页与结果页共用同一顶栏玻璃并去掉白色横条；包含 2.5.12 HDS 搜索框布局与 2.5.11 结果页玻璃顶栏/排序胶囊。"
+# retry 2.5.13
