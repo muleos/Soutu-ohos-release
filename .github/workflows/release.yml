@@ -12,11 +12,11 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/ulhdw0AD1G" -o Soutu-2.5.20-unsigned.hap
-          ls -l Soutu-2.5.20-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/xNI8VSBvOy" -o Soutu-2.5.21-unsigned.hap
+          ls -l Soutu-2.5.21-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.5.20 Soutu-2.5.20-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.20" -n "搜图神器Lite v2.5.20 侧载包：去掉图片多选选中后的整块蓝色选中蒙层，仅保留右上角已选序号圆圈；多选底部悬浮栏升级为与图片详情页悬浮互动栏同款沉浸光感磨砂样式。"
-# trigger 2.5.20
+          gh release create v2.5.21 Soutu-2.5.21-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.21" -n "搜图神器Lite v2.5.21 侧载包：设置页缓存清理拆分为图片缓存、内容缓存、工具缓存三类，可分别清理并提示清理数量。"
+# trigger 2.5.21
