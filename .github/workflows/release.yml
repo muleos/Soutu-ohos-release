@@ -12,11 +12,11 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/kQbqtbRhdH" -o Soutu-2.5.25-unsigned.hap
-          ls -l Soutu-2.5.25-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/CDVMeu31q1" -o Soutu-2.5.26-unsigned.hap
+          ls -l Soutu-2.5.26-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.5.25 Soutu-2.5.25-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.25" -n "搜图神器Lite v2.5.25 侧载包：搜索结果页顶部「全部 / 热门推荐 / 热门动态 / 全网综合」改为首页同款 PillChip 玻璃胶囊按钮，右侧下拉箭头改为玻璃圆钮；「精选图集」对齐官方 160vp 封面尺寸并改为多张照片错位叠放效果，铺满整行不再右侧留白。打包版本：2.5.25 / versionCode 2005025。"
-# trigger 2.5.25
+          gh release create v2.5.26 Soutu-2.5.26-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.26" -n "搜图神器Lite v2.5.26 侧载包：接入轻启商店应用内更新（应用 ID 905）：首页启动静默检查一次，设置页「检查更新」手动走轻启接口；发现新版本弹窗确认后打开轻启安装器并原样传递 uri/intent，未安装轻启回退 GitHub Release 发布页。打包版本：2.5.26 / versionCode 2005026。"
+# trigger 2.5.26
