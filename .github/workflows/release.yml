@@ -12,11 +12,11 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/9sglvkl5BI" -o Soutu-2.5.24-unsigned.hap
-          ls -l Soutu-2.5.24-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/kQbqtbRhdH" -o Soutu-2.5.25-unsigned.hap
+          ls -l Soutu-2.5.25-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.5.24 Soutu-2.5.24-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.24" -n "搜图神器Lite v2.5.24 侧载包：搜索结果页全部分类分区同步安卓官方版本（精选图集 / 热门推荐 / 花瓣 / 堆糖 / 手机壁纸 / 电脑壁纸 / 头像 / 表情包 / 动图 / 全网综合），新增花瓣、堆糖独立分页频道；修复搜索结果页图片无法显示（201 接口 search_word 参数、旧花瓣域名替换、Referer 映射与候选原图兜底）。打包版本：2.5.24 / versionCode 2005024。"
-# trigger 2.5.24
+          gh release create v2.5.25 Soutu-2.5.25-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.25" -n "搜图神器Lite v2.5.25 侧载包：搜索结果页顶部「全部 / 热门推荐 / 热门动态 / 全网综合」改为首页同款 PillChip 玻璃胶囊按钮，右侧下拉箭头改为玻璃圆钮；「精选图集」对齐官方 160vp 封面尺寸并改为多张照片错位叠放效果，铺满整行不再右侧留白。打包版本：2.5.25 / versionCode 2005025。"
+# trigger 2.5.25
