@@ -12,11 +12,11 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/CLZfg93wf5" -o Soutu-2.5.28-unsigned.hap
-          ls -l Soutu-2.5.28-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/G9srCKdQGP" -o Soutu-2.5.29-unsigned.hap
+          ls -l Soutu-2.5.29-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.5.28 Soutu-2.5.28-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.28" -n "搜图神器Lite v2.5.28 侧载包：保存/复制图片进度弹窗改为鸿蒙风格（居中大圆角卡片 + 品牌蓝环形进度 + 中心百分比 + 标题与阶段文案，浅色纯白/深色 #2C2C2E 自适应，进度缓动动画，模态遮罩阻止点击穿透）。打包版本：2.5.28 / versionCode 2005028。"
-# trigger 2.5.28
+          gh release create v2.5.29 Soutu-2.5.29-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.29" -n "搜图神器Lite v2.5.29 侧载包：「我的收藏」新增账号云端同步（登录后在收藏页右上角点「同步」，拉取官方账号图集/画板中采集的收藏图片并合并到本地，只新增不删除本地已有、按原图地址去重，关闭大尺度内容时同步过滤大尺度图片）；「我的下载」「浏览历史」官方无云端记录接口，仍仅保存在本机。打包版本：2.5.29 / versionCode 2005029。"
+# trigger 2.5.29
