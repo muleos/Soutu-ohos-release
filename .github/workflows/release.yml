@@ -12,11 +12,11 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/3bFy2UWSgT" -o Soutu-2.5.27-unsigned.hap
-          ls -l Soutu-2.5.27-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/CLZfg93wf5" -o Soutu-2.5.28-unsigned.hap
+          ls -l Soutu-2.5.28-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.5.27 Soutu-2.5.27-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.27" -n "搜图神器Lite v2.5.27 侧载包：大尺度内容浏览开关接入全局——解析官方 isLargeScale，关闭时请求 is_large_scale=0 并在客户端隐藏大尺度图片/动态/图集/榜单，开启时请求 -1 展示服务端混合内容；首页、专题页、搜索页与广场页监听开关即时过滤并重新拉取，缓存保留标记避免漏出。仅展示官方接口标记内容，不绕过账号或服务端权限。打包版本：2.5.27 / versionCode 2005027。"
-# trigger 2.5.27
+          gh release create v2.5.28 Soutu-2.5.28-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.28" -n "搜图神器Lite v2.5.28 侧载包：保存/复制图片进度弹窗改为鸿蒙风格（居中大圆角卡片 + 品牌蓝环形进度 + 中心百分比 + 标题与阶段文案，浅色纯白/深色 #2C2C2E 自适应，进度缓动动画，模态遮罩阻止点击穿透）。打包版本：2.5.28 / versionCode 2005028。"
+# trigger 2.5.28
