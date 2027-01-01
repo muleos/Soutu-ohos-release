@@ -12,11 +12,11 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/G9srCKdQGP" -o Soutu-2.5.29-unsigned.hap
-          ls -l Soutu-2.5.29-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/pGxs4tKeFg" -o Soutu-2.5.30-unsigned.hap
+          ls -l Soutu-2.5.30-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.5.29 Soutu-2.5.29-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.29" -n "搜图神器Lite v2.5.29 侧载包：「我的收藏」新增账号云端同步（登录后在收藏页右上角点「同步」，拉取官方账号图集/画板中采集的收藏图片并合并到本地，只新增不删除本地已有、按原图地址去重，关闭大尺度内容时同步过滤大尺度图片）；「我的下载」「浏览历史」官方无云端记录接口，仍仅保存在本机。打包版本：2.5.29 / versionCode 2005029。"
-# trigger 2.5.29
+          gh release create v2.5.30 Soutu-2.5.30-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.30" -n "搜图神器Lite v2.5.30 侧载包：1) 搜索页「精选图集」卡片改版，去掉右侧错位露边，改为居中顶部两层浅蓝渐变叠片（深色模式暗蓝灰）、20vp 大圆角主封面 + 轻投影 + 胶囊张数；2) 修复广场动态部分查看不了：广场求图图片流（无动态 id）点击直接进入原生大图查看器，话题页/个人主页同步修复；抖音图床签名过期改用有效缩略图，堆糖 c-ssl 失效域名与花瓣原始 hash 自动切换可用 CDN，修复部分第三方图床动态图片不显示/大图加载失败。打包版本：2.5.30 / versionCode 2005030。"
+# trigger 2.5.30
