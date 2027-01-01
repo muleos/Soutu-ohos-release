@@ -12,11 +12,11 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/CDVMeu31q1" -o Soutu-2.5.26-unsigned.hap
-          ls -l Soutu-2.5.26-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/3bFy2UWSgT" -o Soutu-2.5.27-unsigned.hap
+          ls -l Soutu-2.5.27-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.5.26 Soutu-2.5.26-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.26" -n "搜图神器Lite v2.5.26 侧载包：接入轻启商店应用内更新（应用 ID 905）：首页启动静默检查一次，设置页「检查更新」手动走轻启接口；发现新版本弹窗确认后打开轻启安装器并原样传递 uri/intent，未安装轻启回退 GitHub Release 发布页。打包版本：2.5.26 / versionCode 2005026。"
-# trigger 2.5.26
+          gh release create v2.5.27 Soutu-2.5.27-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.27" -n "搜图神器Lite v2.5.27 侧载包：大尺度内容浏览开关接入全局——解析官方 isLargeScale，关闭时请求 is_large_scale=0 并在客户端隐藏大尺度图片/动态/图集/榜单，开启时请求 -1 展示服务端混合内容；首页、专题页、搜索页与广场页监听开关即时过滤并重新拉取，缓存保留标记避免漏出。仅展示官方接口标记内容，不绕过账号或服务端权限。打包版本：2.5.27 / versionCode 2005027。"
+# trigger 2.5.27
