@@ -12,11 +12,11 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/lXOMBJKwSJ" -o Soutu-2.5.31-unsigned.hap
-          ls -l Soutu-2.5.31-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/xs2YqPtYaU" -o Soutu-2.5.32-unsigned.hap
+          ls -l Soutu-2.5.32-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.5.31 Soutu-2.5.31-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.31" -n "搜图神器Lite v2.5.31 侧载包：首页壁纸瀑布流双指缩放按设备区分：手机默认 2 列，双指缩放切换 2/3 列；平板默认 5 列，双指缩放切换 3/5 列，缩放到 3 列后可正常恢复到 5 列，不再出现 4 列或缩放后卡在 3 列的问题。打包版本：2.5.31 / versionCode 2005031。"
-# trigger 2.5.31
+          gh release create v2.5.32 Soutu-2.5.32-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.32" -n "搜图神器Lite v2.5.32 侧载包：平板/大屏自适应改造：首页壁纸瀑布流平板默认 5 列并支持 3/4/5 列逐级缩放（手机保持 2/3 列）；专题页专题卡片按宽度自适应 2/3/4 列；广场动态瀑布流自适应 2/3/4 列、分类面板 3/4/5 列；动态壁纸、全部标签、搜索热门动态、话题页、我的收藏/下载/浏览历史同步适配平板大屏 3/4 列。打包版本：2.5.32 / versionCode 2005032。"
+# trigger 2.5.32
