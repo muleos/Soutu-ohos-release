@@ -12,11 +12,11 @@ jobs:
     steps:
       - name: Download HAP
         run: |
-          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/pGxs4tKeFg" -o Soutu-2.5.30-unsigned.hap
-          ls -l Soutu-2.5.30-unsigned.hap
+          curl -fL --connect-timeout 15 --max-time 180 --retry 5 --retry-delay 3 "https://aka.doubaocdn.com/s/lXOMBJKwSJ" -o Soutu-2.5.31-unsigned.hap
+          ls -l Soutu-2.5.31-unsigned.hap
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v2.5.30 Soutu-2.5.30-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.30" -n "搜图神器Lite v2.5.30 侧载包：1) 搜索页「精选图集」卡片改版，去掉右侧错位露边，改为居中顶部两层浅蓝渐变叠片（深色模式暗蓝灰）、20vp 大圆角主封面 + 轻投影 + 胶囊张数；2) 修复广场动态部分查看不了：广场求图图片流（无动态 id）点击直接进入原生大图查看器，话题页/个人主页同步修复；抖音图床签名过期改用有效缩略图，堆糖 c-ssl 失效域名与花瓣原始 hash 自动切换可用 CDN，修复部分第三方图床动态图片不显示/大图加载失败。打包版本：2.5.30 / versionCode 2005030。"
-# trigger 2.5.30
+          gh release create v2.5.31 Soutu-2.5.31-unsigned.hap -R "${{ github.repository }}" -t "Soutu Lite v2.5.31" -n "搜图神器Lite v2.5.31 侧载包：首页壁纸瀑布流双指缩放按设备区分：手机默认 2 列，双指缩放切换 2/3 列；平板默认 5 列，双指缩放切换 3/5 列，缩放到 3 列后可正常恢复到 5 列，不再出现 4 列或缩放后卡在 3 列的问题。打包版本：2.5.31 / versionCode 2005031。"
+# trigger 2.5.31
